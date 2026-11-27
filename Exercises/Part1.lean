@@ -11,7 +11,7 @@ import Mathlib
 namespace Exercises
 
 -- 問1:a と b が奇数なら、a + b は偶数
--- ヒント:n として何をとればよいか、紙で計算してから use に書く
+-- ヒント:n として何をとればよいか、先に計算してから use に書く
 theorem odd_add_odd (a b : ℕ)
     (ha : ∃ k, a = 2 * k + 1)
     (hb : ∃ m, b = 2 * m + 1) :
