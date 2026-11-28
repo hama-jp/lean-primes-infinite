@@ -5,7 +5,7 @@ YouTube「海外テックの『これマジ?』」の Lean入門 前編・後編
 - 前編:日本語の証明を1行ずつ Lean に写す(偶数 + 偶数 は偶数、整除の和)
   動画:https://youtu.be/T-IzI7fliuA
 - 後編:素数は無限にある、を Lean で証明する
-  動画:https://youtu.be/aG7pxz4EX1k (2026-11-28 20:00 公開)
+  動画:https://youtu.be/aG7pxz4EX1k
 
 ## ファイル
 
